@@ -29,6 +29,9 @@ let
 
 in
 {
-  home.packages = [ dotnet ];
+  home.packages = [
+    dotnet
+    pkgs.powershell
+  ];
   home.sessionVariables.DOTNET_ROOT = "${dotnet}";
 }
