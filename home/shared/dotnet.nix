@@ -32,6 +32,7 @@ in
   home.packages = [
     dotnet
     pkgs.powershell
+    pkgs.protobuf_25
   ];
   home.sessionVariables.DOTNET_ROOT = "${dotnet}";
 }
